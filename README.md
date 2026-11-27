@@ -333,10 +333,12 @@ public class Employee {
 ## OUTPUT
 
 ### Application
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/06763c06-1ad9-459c-bffc-e935d8c171a8" />
+<img width="1376" height="768" alt="output 1" src="https://github.com/user-attachments/assets/b14b1257-fd0b-4555-9841-b515597a893f" />
+
 
 ### Firebase
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7b9aeef4-6d43-44c8-a65d-805f464a7c10" />
+<img width="1362" height="768" alt="Output 2" src="https://github.com/user-attachments/assets/df7348da-a215-4d83-a245-593461b94e37" />
+
 
 
 
